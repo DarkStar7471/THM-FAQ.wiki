@@ -17,7 +17,7 @@ There are currently 13 levels:
 * 0xD [God]
 
 These are obtained at the following number of points:
-
+```
 * 0x1          -- 0
 * 0x2          -- 1000
 * 0x3          -- 2500
@@ -32,6 +32,7 @@ These are obtained at the following number of points:
 * 0xC [Guru]   -- 85000
 * 0xD [God]    -- 10000
 
+```
 
 
 To echo your level across to your Discord profile, send a message to the TryHackMe bot whenever you level up on the website. Your message should take the format of `!verify <token>`.
