@@ -33,7 +33,6 @@ These are obtained at the following number of points:
 * 0xD [God]    -- 10000
 
 
-***
 
 To echo your level across to your Discord profile, send a message to the TryHackMe bot whenever you level up on the website. Your message should take the format of `!verify <token>`.
 You can find your discord token on your TryHackMe profile page, in the "Other" section.
